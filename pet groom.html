@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Grooming Services</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Assuming a CSS file for main website styles -->
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #444;
+            background-color: #f9f3ef;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #f9f3ef;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #333;
+            margin: 0;
+            font-weight: bold;
+        }
+        header p {
+            font-size: 1.2rem;
+            color: #666;
+            margin: 10px 0 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+        .services-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .service {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 15px;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .service h2 {
+            color: #333;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        .service p {
+            color: #666;
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+        .price {
+            color: #28a745;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .book-btn {
+            background-color: #333;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        .book-btn:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pet Grooming Packages</h1>
+        <p>Choose the best grooming package to keep your furry friend clean, healthy, and happy!</p>
+    </header>
+    <div class="container">
+        <div class="services-container">
+            <div class="service">
+                <h2>Normal Bath</h2>
+                <p>A refreshing bath to keep your pet clean and happy.</p>
+                <p class="price">₹800</p>
+                <button class="book-btn" onclick="location.href='book groom.html'">Book Now</button>
+            </div>
+            <div class="service">
+                <h2>Disinfection Bath</h2>
+                <p>Specialized bath to remove harmful germs and bacteria.</p>
+                <p class="price">₹1,200</p>
+                <button class="book-btn" onclick="location.href='book groom.html'">Book Now</button>
+            </div>
+            <div class="service">
+                <h2>Medical Bath</h2>
+                <p>Therapeutic bath for pets with skin conditions or allergies.</p>
+                <p class="price">₹2,200</p>
+                <button class="book-btn" onclick="location.href='book groom.html'">Book Now</button>
+            </div>
+            <div class="service">
+                <h2>Steam Bath</h2>
+                <p>Relaxing steam bath to rejuvenate your pet's coat and skin.</p>
+                <p class="price">₹2,400</p>
+                <button class="book-btn" onclick="location.href='book groom.html'">Book Now</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

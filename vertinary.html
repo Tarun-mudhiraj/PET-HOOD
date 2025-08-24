@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinary Services - Pethood</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #444;
+            background-color: #f9f3ef;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #28a745;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin: 10px 0 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        .services-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .service {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 15px;
+            padding: 20px;
+            width: 250px;
+            height: 250px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .service h3 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .service p {
+            font-size: 1rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .price {
+            font-size: 1.2rem;
+            color: #28a745;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .book-btn {
+            background-color: #333;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        .book-btn:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Veterinary Services</h1>
+        <p>Your pet care partner in good times and bad</p>
+    </header>
+    <main class="container">
+        <h2>Our Veterinary Services</h2>
+        <p>Explore our veterinary services for your pets.</p>
+        <div class="services-container">
+            <div class="service">
+                <h3>Regular Check-Up</h3>
+                <p>Ensure your pet's health with routine check-ups.</p>
+                <p class="price">₹500</p>
+                <button class="book-btn" onclick="location.href='vertinary book.html'">Book Now</button>
+            </div>
+            <div class="service">
+                <h3>Medical illness</h3>
+                <p>Comprehensive care for your pet's medical needs.</p>
+                <p class="price">₹1,200</p>
+                <button class="book-btn" onclick="location.href='vertinary book.html'">Book Now</button>
+            </div>
+            <div class="service">
+                <h3>Vaccination</h3>
+                <p>Protect your pet with essential vaccinations.</p>
+                <p class="price">₹800</p>
+                <button class="book-btn" onclick="location.href='vertinary book.html'">Book Now</button>
+            </div>
+            <div class="service">
+                <h3>Medical Emergency</h3>
+                <p>Immediate care for urgent medical situations.</p>
+                <p class="price">₹2,000</p>
+                <button class="book-btn" onclick="location.href='vertinary book.html'">Book Now</button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

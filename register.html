@@ -1,0 +1,212 @@
+<?php
+include 'db.php';
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $username = $_POST['username'];
+    $email = $_POST['email'];
+    $password = password_hash($_POST['password'], PASSWORD_BCRYPT);
+
+    // Check if email already exists
+    $check_email = $conn->prepare("SELECT * FROM users WHERE email = ?");
+    $check_email->bind_param("s", $email);
+    $check_email->execute();
+    $result = $check_email->get_result();
+
+    if ($result->num_rows > 0) {
+        header("Location: index.php?error=email_exists"); // Redirect with error
+        exit();
+    } else {
+        // Insert new user
+        $stmt = $conn->prepare("INSERT INTO users (username, email, password) VALUES (?, ?, ?)");
+        $stmt->bind_param("sss", $username, $email, $password);
+
+        if ($stmt->execute()) {
+            header("Location: index.php?login=success"); // Redirect with login success flag
+            exit();
+        } else {
+            header("Location: index.php?error=registration_failed"); // Redirect with error
+            exit();
+        }
+
+        $stmt->close();
+    }
+
+    $check_email->close();
+    $conn->close();
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login & Register</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        margin-left: 374px;
+    }
+
+    header {
+        background-color: rgba(51, 51, 51, 0.7);
+        padding: 20px 0;
+        position: absolute;
+        width: 0%;
+        z-index: 10;
+        height: 750px;
+
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(124deg, #ffffff, #000000);
+    }
+
+
+
+    .container {
+        width: 350px;
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        transition: 0.5s;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    .input-group {
+        margin: 10px 0;
+        position: relative;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 10px;
+        padding-left: 40px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        outline: none;
+    }
+
+    .input-group i {
+        position: absolute;
+        left: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #555;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 10px;
+        background: #667eea;
+        border: none;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 5px;
+        margin-top: 10px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #5563c1;
+    }
+
+    .toggle {
+        margin-top: 15px;
+        font-size: 14px;
+        cursor: pointer;
+        color: #667eea;
+    }
+
+    .hidden {
+        display: none;
+    }
+</style>
+</head>
+
+<body>
+
+    <body>
+
+        <div class="container">
+            <h2 id="formTitle">Register</h2>
+
+            <!-- Register Form -->
+            <form id="registerForm" action="register.html" method="POST">
+                <div class="input-group">
+                    <i>👤</i>
+                    <input type="text" name="username" placeholder="Username" required />
+                </div>
+                <div class="input-group">
+                    <i>📧</i>
+                    <input type="email" name="email" placeholder="Email" required />
+                </div>
+                <div class="input-group">
+                    <i>🔒</i>
+                    <input type="password" name="password" placeholder="Password" required />
+                </div>
+                <button type="submit" class="btn">Register</button>
+                <p class="toggle" onclick="toggleForms()">Already have an account? Login</p>
+            </form>
+
+
+            <!-- Login Form -->
+            <form id="loginForm" class="hidden" action="register.html" method="POST">
+                <div class="input-group">
+                    <i>👤</i>
+                    <input type="text" name="username" placeholder="Username" required />
+                </div>
+                <div class="input-group">
+                    <i>🔒</i>
+                    <input type="password" name="password" placeholder="Password" required />
+                </div>
+                <button type="submit" class="btn">Login</button>
+                <p class="toggle" onclick="toggleForms()">Don't have an account? Register</p>
+            </form>
+
+        </div>
+
+        <script>
+            function toggleForms() {
+                let loginForm = document.getElementById("loginForm");
+                let registerForm = document.getElementById("registerForm");
+                let formTitle = document.getElementById("formTitle");
+
+                loginForm.classList.toggle("hidden");
+                registerForm.classList.toggle("hidden");
+                formTitle.textContent = loginForm.classList.contains("hidden") ? "Register" : "Login";
+            }
+        </script>
+
+    </body>
+
+
+</body>
+
+</html>

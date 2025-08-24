@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Relocation - Pethood</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #444;
+            background-color: #f9f3ef;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #f9f3ef;
+            color: #333;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            font-weight: bold;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin: 10px 0 0;
+            color: #666;
+        }
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        main h2 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        main p {
+            font-size: 1rem;
+            color: #666;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 1rem;
+            text-align: left;
+            background-color: #fff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+        }
+        th {
+            background-color: #f9f3ef;
+            color: #333;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        .info-section {
+            margin-top: 40px;
+        }
+        .info-section h3 {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+        .info-section h4 {
+            font-size: 1.5rem;
+            color: #28a745;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .info-section p {
+            font-size: 1rem;
+            color: #444;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .info-section ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            color: #444;
+        }
+        .info-section ul li {
+            margin-bottom: 5px;
+        }
+        .highlight {
+            color: #28a745;
+            font-weight: bold;
+        }
+        .book-now-btn {
+            display: block;
+            width: 200px;
+            margin: 40px auto;
+            padding: 10px 20px;
+            font-size: 1rem;
+            color: #fff;
+            background-color: #000000;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .book-now-btn:hover {
+            background-color: #1e7a38;
+        }
+        footer {
+            background-color: #f9f3ef;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pethood</h1>
+        <p>Comfortable ride for your pet</p>
+    </header>
+    <main>
+        <h2>Pet Relocation Services</h2>
+        <p>Explore our relocation options for your pets.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Size</th>
+                    <th>Used For</th>
+                    <th>Dimensions (L x B x H in cms)</th>
+                    <th>Actual Weight (Approx)</th>
+                    <th>Volumetric Weight (Approx)</th>
+                    <th>Market Price & Our Price (INR)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Giant XXL 48"</td>
+                    <td>Giant dogs (great danes, big GSDs, rottweilers)</td>
+                    <td>122 x 81 x 89</td>
+                    <td>20 kgs</td>
+                    <td>147 kgs</td>
+                    <td><span class="highlight">Market ₹44,500</span><br><strong class="highlight">Pethood ₹36,000</strong></td>
+                </tr>
+                <tr>
+                    <td>XXL 40"</td>
+                    <td>Large dogs (labradors, GSDs)</td>
+                    <td>102 x 69 x 76</td>
+                    <td>12 kgs</td>
+                    <td>89 kgs</td>
+                    <td><span class="highlight">Market ₹17,500</span><br><strong class="highlight">Pethood ₹14,500</strong></td>
+                </tr>
+                <tr>
+                    <td>XL 36"</td>
+                    <td>Medium dogs (indies, small labradors)</td>
+                    <td>91 x 61 x 69</td>
+                    <td>9 kgs</td>
+                    <td>63 kgs</td>
+                    <td><span class="highlight">Market ₹14,500</span><br><strong class="highlight">Pethood ₹12,500</strong></td>
+                </tr>
+                <tr>
+                    <td>L 32"</td>
+                    <td>Small sized dogs (beagles)</td>
+                    <td>81 x 58 x 61</td>
+                    <td>7 kgs</td>
+                    <td>48 kgs</td>
+                    <td><span class="highlight">Market ₹12,500</span><br><strong class="highlight">Pethood ₹10,500</strong></td>
+                </tr>
+                <tr>
+                    <td>M 28"</td>
+                    <td>Puppies, Cats</td>
+                    <td>71 x 53 x 48</td>
+                    <td>5 kgs</td>
+                    <td>31 kgs</td>
+                    <td><span class="highlight">Market ₹10,500</span><br><strong class="highlight">Pethood ₹8,500</strong></td>
+                </tr>
+                <tr>
+                    <td>S 25"</td>
+                    <td>Kittens, Small Cats</td>
+                    <td>64 x 42 x 43</td>
+                    <td>3 kgs</td>
+                    <td>20 kgs</td>
+                    <td><span class="highlight">Market ₹8,500</span><br><strong class="highlight">Pethood ₹6,500</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="info-section">
+            <h3>2. Airline Freight Charges (Payable to the Airline)</h3>
+            <p>Airlines charge freight as per the <span class="highlight">actual weight</span> (crate + pet) or <span class="highlight">volumetric weight</span> (crate), whichever is higher. Volumetric weight is calculated using Length (L), Breadth (B), and Height (H) of the pet crate. For an XXL size (40") crate of 102 x 69 x 76, the volumetric weight is approx 89 kgs. Even though the actual weight is less, the airlines charge by the volumetric weight. The per kg rate ranges from <span class="highlight">INR 90 to 150</span>. In addition, there are other cargo handling, live animal, x-ray costs plus taxes.</p>
+            <p><strong>Please call up the respective airline cargo offices to know the exact freight charges.</strong></p>
+            <h4>Approx Freight Charges:</h4>
+            <ul>
+                <li>Spicejet Mumbai to Bangalore 40" XXL crate = <span class="highlight">INR 14,000</span></li>
+                <li>Spicejet Bangalore to Delhi 32" L = <span class="highlight">INR 10,000</span></li>
+                <li>Air India Hyderabad to Pune 28" M crate = <span class="highlight">INR 8,000</span></li>
+                <li>Air India Delhi to Bangalore 48" Giant crate = <span class="highlight">INR 30,000</span></li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h3>3. Other Costs</h3>
+            <p>You may have to account for the following costs too while travelling with your pets by air:</p>
+            <ul>
+                <li>Pet cabs to and from the airport = <span class="highlight">INR 12-20 per km</span></li>
+                <li>Fit-to-fly certificate from your local vet = <span class="highlight">INR 500 - 1000</span></li>
+                <li>Pet bowls = <span class="highlight">INR 200 - 300 each</span></li>
+                <li>Absorbent cooling mats = <span class="highlight">INR 500 - 1500 each</span></li>
+                <li>Food, water, treats</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h3>(B) Train Travel</h3>
+            <p><strong>First of all, minimum 2 passenger tickets should be booked in the 1st AC of the train to be allotted a coupe/cabin.</strong></p>
+            <p>For pets, Indian Railways charge freight according to their parcel booking rules. They consider only the <span class="highlight">ACTUAL weight</span> of the pet and the travel distance to calculate the cost. No crate is required while traveling by train as the pet goes inside with you in the 1st AC Coupe / Cabin as allotted.</p>
+            <h4>Approx Parcel Booking Charges Per Pet:</h4>
+            <ul>
+                <li>Vizag to Secunderabad = <span class="highlight">INR 350</span></li>
+                <li>New Delhi to Nagpur = <span class="highlight">INR 550</span></li>
+                <li>New Delhi to Madgaon = <span class="highlight">INR 900</span></li>
+                <li>Secunderabad to New Delhi = <span class="highlight">INR 750</span></li>
+                <li>Mumbai to Bangalore = <span class="highlight">INR 550</span></li>
+            </ul>
+            <p><strong>Please go to the parcel office of the source station with a confirmed coupe/cabin ticket minimum 2 hrs before the start of the journey.</strong></p>
+            <h4>Other Costs:</h4>
+            <ul>
+                <li>Pet cabs to and from the railway station = <span class="highlight">INR 12-20 per km</span></li>
+                <li>Fit-to-travel certificate from your local vet = <span class="highlight">INR 500 - 1000</span></li>
+                <li>Pet bowls = <span class="highlight">INR 200 - 300 each</span></li>
+                <li>Absorbent cooling mats = <span class="highlight">INR 500 - 1500 each</span></li>
+                <li>Food, water, treats</li>
+            </ul>
+        </div>
+
+        <!-- Book Now Button -->
+        <a href="Pet relocbook.html" class="book-now-btn">Book Now</a>
+    </main>
+    <footer>
+        <p>&copy; 2025 Pethood. All rights reserved.</p>
+    </footer>
+</body>
+</html>

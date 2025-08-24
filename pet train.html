@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Training Packages</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .training-container {
+            padding: 50px 100px;
+            background-color: #fdf8f4;
+        }
+
+        .training-container h1 {
+            font-size: 36px;
+            font-weight: bold;
+            color: #3e3e3e;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .training-container p {
+            font-size: 18px;
+            color: #3e3e3e;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .packages-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .package {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .package:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .package h3 {
+            font-size: 24px;
+            font-weight: bold;
+            color: #3e3e3e;
+            margin-bottom: 10px;
+        }
+
+        .package p {
+            font-size: 16px;
+            color: #3e3e3e;
+            margin-bottom: 10px;
+        }
+
+        .package .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #3e3e3e;
+            margin-bottom: 15px;
+        }
+
+        .package .btn {
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 30px;
+            background-color: #3e3e3e;
+            color: #fdf8f4;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .package .btn:hover {
+            background-color: #5a5a5a;
+        }
+    </style>
+</head>
+<body>
+    <header class="bg-success text-white text-center p-5">
+        <h1>Pet Training Packages</h1>
+        <p>Choose the best training package for your furry friend!</p>
+    </header>
+    <main class="training-container">
+        <h1>Our Training Packages</h1>
+        <p>We offer affordable and effective training packages to help your pet become well-behaved and happy.</p>
+        <div class="packages-container">
+            <!-- 2 Weeks Package -->
+            <div class="package">
+                <h3>2 Weeks Training</h3>
+                <p>Basic obedience training for your pet.</p>
+                <p class="price">₹2,000</p>
+                <button class="btn" onclick="location.href='train book.html'">Book Now</button>
+            </div>
+            <!-- 1 Month Package -->
+            <div class="package">
+                <h3>1 Month Training</h3>
+                <p>Comprehensive training for better behavior.</p>
+                <p class="price">₹4,500</p>
+                <button class="btn" onclick="location.href='train book.html'">Book Now</button>
+            </div>
+            <!-- 3 Months Package -->
+            <div class="package">
+                <h3>3 Months Training</h3>
+                <p>Advanced training for long-term results.</p>
+                <p class="price">₹11,000</p>
+                <button class="btn" onclick="location.href='train book.html'">Book Now</button>
+            </div>
+            <!-- 6 Months Package -->
+            <div class="package">
+                <h3>6 Months Training</h3>
+                <p>Complete training for a well-disciplined pet.</p>
+                <p class="price">₹19,000</p>
+                <button class="btn" onclick="location.href='train book.html'">Book Now</button>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-light text-center py-3">
+        <p>&copy; 2025 Pethood. All rights reserved.</p>
+    </footer>
+</body>
+</html>

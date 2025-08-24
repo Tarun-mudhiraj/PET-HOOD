@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Training Package</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #fdf8f4;
+            color: #3e3e3e;
+            margin: 0;
+            padding: 0;
+        }
+
+        .booking-container {
+            padding: 50px 100px;
+            background-color: #fdf8f4;
+        }
+
+        .booking-container h1 {
+            font-size: 36px;
+            font-weight: bold;
+            color: #3e3e3e;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .booking-container p {
+            font-size: 18px;
+            color: #3e3e3e;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .booking-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+        }
+
+        .booking-form label {
+            font-size: 16px;
+            font-weight: bold;
+            color: #3e3e3e;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .booking-form input,
+        .booking-form textarea,
+        .booking-form select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .booking-form button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 30px;
+            background-color: #3e3e3e;
+            color: #fdf8f4;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            width: 100%;
+        }
+
+        .booking-form button:hover {
+            background-color: #5a5a5a;
+        }
+    </style>
+</head>
+<body>
+    <header class="bg-success text-white text-center p-5">
+        <h1>Book Your Training Package</h1>
+        <p>Fill in your details to book the best training package for your pet!</p>
+    </header>
+    <main class="booking-container">
+        <h1>Training Package Booking</h1>
+        <p>Please provide your details below to complete the booking process.</p>
+        <form class="booking-form" action="/submit-booking" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+            <label for="email">Email ID</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="address">Address</label>
+            <textarea id="address" name="address" placeholder="Enter your address" rows="4" required></textarea>
+
+            <label for="breed">Dog Breed</label>
+            <input type="text" id="breed" name="breed" placeholder="Enter your dog's breed" required>
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+    <footer class="bg-light text-center py-3">
+        <p>&copy; 2025 Pethood. All rights reserved.</p>
+    </footer>
+</body>
+</html>
